@@ -133,10 +133,10 @@ button.pack(pady=10)
 
 text_box = tk.Text(
     root,
-    fg="white",
+    fg="yellow",
     height=100,
     width=200,
-    bg="blue"
+    bg="black"
 )
 
 text_box.pack(padx=10,pady=10)
